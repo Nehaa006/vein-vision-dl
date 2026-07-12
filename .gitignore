@@ -1,0 +1,22 @@
+# Python cache files (generated automatically when running scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data Preparation & Datasets (CRITICAL: Prevents uploading 1,000+ images)
+data_preparation/mask_seeds/
+dataset/
+
+# Deep Learning Models (ONNX / Weights)
+*.onnx
+*.pth
+*.pt
+
+# OS Specific hidden files
+.DS_Store
+Thumbs.db
